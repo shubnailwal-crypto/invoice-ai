@@ -50,7 +50,7 @@ docs/       PROMPTS.md and notes
 - [ ] Step 6: Textract on one invoice
 - [x] Step 7: map Textract output to schema
 - [ ] Step 8: LLM fills gaps (Ollama)
-- [ ] Step 9: evaluation script and baseline
+- [x] Step 9: evaluation script and baseline
 - [ ] Step 10: store files and results
 - [ ] Step 11: Redis cache by file hash
 - [ ] Step 12: background jobs
