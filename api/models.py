@@ -45,6 +45,7 @@ class InvoiceRecord(Base):
     incoterms: Mapped[str | None] = mapped_column(String(32))
 
     needs_review: Mapped[list[str]] = mapped_column(JSON, default=list)
+    reviewed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
     line_items: Mapped[list[LineItemRecord]] = relationship(

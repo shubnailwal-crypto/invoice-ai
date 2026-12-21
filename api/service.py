@@ -3,7 +3,10 @@
 from __future__ import annotations
 
 import mimetypes
+from datetime import UTC, datetime
+from decimal import Decimal
 
+from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from api.config import PIPELINE_VERSION
@@ -69,3 +72,62 @@ def save_extraction(
     record.status = Status.NEEDS_REVIEW if needs_review or invoice is None else Status.DONE
     session.commit()
     return record
+
+
+class InvalidState(Exception):
+    """Raised when an action does not apply to the invoice's current status."""
+
+
+def approve_invoice(session: Session, record: InvoiceRecord, now: datetime | None = None) -> InvoiceRecord:
+    """A person accepts a flagged invoice. Only needs_review invoices with extracted data can be approved."""
+    if record.status != Status.NEEDS_REVIEW:
+        raise InvalidState(f"invoice is {record.status}; only needs_review invoices can be approved")
+    if record.total is None:
+        raise InvalidState("invoice has no extracted data to approve")
+    record.status = Status.DONE
+    record.reviewed_at = now or datetime.now(UTC)
+    session.commit()
+    return record
+
+
+def review_queue(session: Session, limit: int) -> list[InvoiceRecord]:
+    stmt = (
+        select(InvoiceRecord)
+        .where(InvoiceRecord.status == Status.NEEDS_REVIEW)
+        .order_by(InvoiceRecord.id)
+        .limit(limit)
+    )
+    return list(session.scalars(stmt))
+
+
+def compute_stats(session: Session) -> dict:
+    """Counts by status, auto-approval, and approved totals per currency.
+
+    auto_approved = done with no human review. approved_totals_by_currency sums
+    the totals of done invoices, one currency at a time.
+    """
+    total = session.scalar(select(func.count(InvoiceRecord.id))) or 0
+    by_status = {
+        status: count
+        for status, count in session.execute(
+            select(InvoiceRecord.status, func.count(InvoiceRecord.id)).group_by(InvoiceRecord.status)
+        ).all()
+    }
+    auto_approved = session.scalar(
+        select(func.count(InvoiceRecord.id)).where(
+            InvoiceRecord.status == Status.DONE, InvoiceRecord.reviewed_at.is_(None)
+        )
+    ) or 0
+    totals = session.execute(
+        select(InvoiceRecord.currency, func.sum(InvoiceRecord.total))
+        .where(InvoiceRecord.status == Status.DONE, InvoiceRecord.total.is_not(None))
+        .group_by(InvoiceRecord.currency)
+    ).all()
+    review_count = by_status.get(Status.NEEDS_REVIEW, 0)
+    return {
+        "total_invoices": total,
+        "by_status": by_status,
+        "auto_approved": auto_approved,
+        "review_rate": round(review_count / total, 4) if total else 0.0,
+        "approved_totals_by_currency": {cur: Decimal(str(s)) for cur, s in totals if cur is not None},
+    }

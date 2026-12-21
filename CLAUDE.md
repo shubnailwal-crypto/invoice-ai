@@ -54,7 +54,7 @@ docs/       PROMPTS.md and notes
 - [ ] Step 10: store files and results
 - [x] Step 11: Redis cache by file hash
 - [x] Step 12: background jobs
-- [ ] Step 13: FastAPI endpoints
+- [x] Step 13: FastAPI endpoints
 - [ ] Step 14: Cognito authentication
 - [ ] Step 15: frontend on Amplify
 - [ ] Step 16: GitHub Actions CI
