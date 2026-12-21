@@ -53,7 +53,7 @@ docs/       PROMPTS.md and notes
 - [x] Step 9: evaluation script and baseline
 - [ ] Step 10: store files and results
 - [x] Step 11: Redis cache by file hash
-- [ ] Step 12: background jobs
+- [x] Step 12: background jobs
 - [ ] Step 13: FastAPI endpoints
 - [ ] Step 14: Cognito authentication
 - [ ] Step 15: frontend on Amplify
