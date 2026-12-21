@@ -48,7 +48,7 @@ docs/       PROMPTS.md and notes
 - [x] Step 4: test set (samples/ with expected JSON)
 - [x] Step 5: Pydantic schema and passes_math()
 - [ ] Step 6: Textract on one invoice
-- [ ] Step 7: map Textract output to schema
+- [x] Step 7: map Textract output to schema
 - [ ] Step 8: LLM fills gaps (Ollama)
 - [ ] Step 9: evaluation script and baseline
 - [ ] Step 10: store files and results

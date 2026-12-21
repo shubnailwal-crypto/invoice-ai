@@ -1,0 +1,41 @@
+{
+  "_note": "SYNTHETIC fixture, hand-written in the AnalyzeExpense response shape. Not captured from AWS. Values match samples/de-de-01 as printed (EU number format, dotted date).",
+  "DocumentMetadata": {"Pages": 1},
+  "ExpenseDocuments": [
+    {
+      "ExpenseIndex": 1,
+      "SummaryFields": [
+        {"Type": {"Text": "VENDOR_NAME", "Confidence": 98.0}, "ValueDetection": {"Text": "Müller Bürotechnik GmbH", "Confidence": 98.0}},
+        {"Type": {"Text": "TAX_PAYER_ID", "Confidence": 94.5}, "ValueDetection": {"Text": "DE 287 561 034", "Confidence": 94.5}},
+        {"Type": {"Text": "INVOICE_RECEIPT_ID", "Confidence": 97.1}, "ValueDetection": {"Text": "RE-2026-0318", "Confidence": 97.1}},
+        {"Type": {"Text": "INVOICE_RECEIPT_DATE", "Confidence": 97.8}, "ValueDetection": {"Text": "02.03.2026", "Confidence": 97.8}},
+        {"Type": {"Text": "SUBTOTAL", "Confidence": 96.2}, "ValueDetection": {"Text": "984,60 €", "Confidence": 96.2}},
+        {"Type": {"Text": "TOTAL", "Confidence": 98.4}, "ValueDetection": {"Text": "1.207,57 €", "Confidence": 98.4}},
+        {"Type": {"Text": "TAX", "Confidence": 96.0}, "ValueDetection": {"Text": "187,07 €", "Confidence": 96.0}}
+      ],
+      "LineItemGroups": [
+        {
+          "LineItemGroupIndex": 1,
+          "LineItems": [
+            {
+              "LineItemExpenseFields": [
+                {"Type": {"Text": "ITEM", "Confidence": 97.0}, "ValueDetection": {"Text": "Bürostuhl ergonomisch", "Confidence": 97.0}},
+                {"Type": {"Text": "QUANTITY", "Confidence": 95.5}, "ValueDetection": {"Text": "3", "Confidence": 95.5}},
+                {"Type": {"Text": "UNIT_PRICE", "Confidence": 93.2}, "ValueDetection": {"Text": "289,00 €", "Confidence": 93.2}},
+                {"Type": {"Text": "PRICE", "Confidence": 97.4}, "ValueDetection": {"Text": "867,00 €", "Confidence": 97.4}}
+              ]
+            },
+            {
+              "LineItemExpenseFields": [
+                {"Type": {"Text": "ITEM", "Confidence": 96.1}, "ValueDetection": {"Text": "Druckerpapier A4 (5 Pakete)", "Confidence": 96.1}},
+                {"Type": {"Text": "QUANTITY", "Confidence": 94.0}, "ValueDetection": {"Text": "12", "Confidence": 94.0}},
+                {"Type": {"Text": "UNIT_PRICE", "Confidence": 92.7}, "ValueDetection": {"Text": "9,80 €", "Confidence": 92.7}},
+                {"Type": {"Text": "PRICE", "Confidence": 96.9}, "ValueDetection": {"Text": "117,60 €", "Confidence": 96.9}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
