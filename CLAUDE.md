@@ -52,7 +52,7 @@ docs/       PROMPTS.md and notes
 - [ ] Step 8: LLM fills gaps (Ollama)
 - [x] Step 9: evaluation script and baseline
 - [ ] Step 10: store files and results
-- [ ] Step 11: Redis cache by file hash
+- [x] Step 11: Redis cache by file hash
 - [ ] Step 12: background jobs
 - [ ] Step 13: FastAPI endpoints
 - [ ] Step 14: Cognito authentication
