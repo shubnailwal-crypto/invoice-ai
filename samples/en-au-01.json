@@ -1,0 +1,33 @@
+{
+  "file": "en-au-01.pdf",
+  "synthetic": true,
+  "language": "en",
+  "locale": "en-AU",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Brisbane Coastal Parts Pty Ltd",
+    "vendor_tax_id": "ABN 51 824 753 556",
+    "invoice_number": "BCP-4471",
+    "invoice_date": "2026-02-11",
+    "currency": "AUD",
+    "line_items": [
+      {
+        "description": "Marine bearing 40 mm",
+        "quantity": "5",
+        "unit_price": "27.80",
+        "line_total": "139.00"
+      },
+      {
+        "description": "Grease cartridge 400 g",
+        "quantity": "24",
+        "unit_price": "5.10",
+        "line_total": "122.40"
+      }
+    ],
+    "tax": "26.14",
+    "freight": "18.00",
+    "handling": "6.00",
+    "incoterms": null,
+    "total": "311.54"
+  }
+}

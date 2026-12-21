@@ -1,0 +1,33 @@
+{
+  "file": "es-es-01.pdf",
+  "synthetic": true,
+  "language": "es",
+  "locale": "es-ES",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Levante Suministros Industriales S.L.",
+    "vendor_tax_id": "ES B46 221 508",
+    "invoice_number": "LSI-2026-1184",
+    "invoice_date": "2026-02-14",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Guantes de trabajo talla L (caja)",
+        "quantity": "15",
+        "unit_price": "18.90",
+        "line_total": "283.50"
+      },
+      {
+        "description": "Gafas de seguridad",
+        "quantity": "40",
+        "unit_price": "4.25",
+        "line_total": "170.00"
+      }
+    ],
+    "tax": "95.24",
+    "freight": "22.50",
+    "handling": "0.00",
+    "incoterms": null,
+    "total": "571.24"
+  }
+}

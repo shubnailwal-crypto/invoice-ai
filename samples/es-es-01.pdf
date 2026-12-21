@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 1322 >>
+stream
+BT /F1 8 Tf 50 812 Td (Proveedor) Tj ET
+BT /F2 13 Tf 50 798 Td (Levante Suministros Industriales S.L.) Tj ET
+BT /F1 9 Tf 50 783 Td (Calle Industria 23, 46988 Paterna, Valencia) Tj ET
+BT /F1 9 Tf 50 769 Td (ES B46 221 508) Tj ET
+BT /F2 20 Tf 370 798 Td (Factura) Tj ET
+BT /F1 9.5 Tf 370 774 Td (Nº factura: LSI-2026-1184) Tj ET
+BT /F1 9.5 Tf 370 760 Td (Fecha: 14/02/2026) Tj ET
+BT /F2 9 Tf 50 700 Td (Descripción) Tj ET
+BT /F2 9 Tf 330 700 Td (Cant.) Tj ET
+BT /F2 9 Tf 385 700 Td (Precio unitario) Tj ET
+BT /F2 9 Tf 490 700 Td (Importe) Tj ET
+BT /F1 9.5 Tf 50 682 Td (Guantes de trabajo talla L \(caja\)) Tj ET
+BT /F1 9.5 Tf 330 682 Td (15) Tj ET
+BT /F1 9.5 Tf 385 682 Td (18,90 €) Tj ET
+BT /F1 9.5 Tf 490 682 Td (283,50 €) Tj ET
+BT /F1 9.5 Tf 50 664 Td (Gafas de seguridad) Tj ET
+BT /F1 9.5 Tf 330 664 Td (40) Tj ET
+BT /F1 9.5 Tf 385 664 Td (4,25 €) Tj ET
+BT /F1 9.5 Tf 490 664 Td (170,00 €) Tj ET
+BT /F1 9.5 Tf 385 634 Td (Base imponible) Tj ET
+BT /F1 9.5 Tf 490 634 Td (453,50 €) Tj ET
+BT /F1 9.5 Tf 385 618 Td (Transporte) Tj ET
+BT /F1 9.5 Tf 490 618 Td (22,50 €) Tj ET
+BT /F1 9.5 Tf 385 602 Td (Manipulación) Tj ET
+BT /F1 9.5 Tf 490 602 Td (0,00 €) Tj ET
+BT /F1 9.5 Tf 385 586 Td (IVA 21%) Tj ET
+BT /F1 9.5 Tf 490 586 Td (95,24 €) Tj ET
+BT /F2 9.5 Tf 385 570 Td (Total) Tj ET
+BT /F2 9.5 Tf 490 570 Td (571,24 €) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1824
+%%EOF

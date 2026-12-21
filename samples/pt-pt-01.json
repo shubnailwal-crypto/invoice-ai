@@ -1,0 +1,33 @@
+{
+  "file": "pt-pt-01.pdf",
+  "synthetic": true,
+  "language": "pt",
+  "locale": "pt-PT",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Douro Ferragens Lda.",
+    "vendor_tax_id": "PT 507 318 264",
+    "invoice_number": "DF-2026-0931",
+    "invoice_date": "2026-02-05",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Parafuso autoperfurante 4,8x35",
+        "quantity": "500",
+        "unit_price": "0.12",
+        "line_total": "60.00"
+      },
+      {
+        "description": "Broca para metal 6 mm",
+        "quantity": "12",
+        "unit_price": "4.90",
+        "line_total": "58.80"
+      }
+    ],
+    "tax": "27.32",
+    "freight": "12.00",
+    "handling": "0.00",
+    "incoterms": null,
+    "total": "158.12"
+  }
+}

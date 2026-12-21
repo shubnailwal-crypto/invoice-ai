@@ -1,0 +1,33 @@
+{
+  "file": "pt-pt-02.pdf",
+  "synthetic": true,
+  "language": "pt",
+  "locale": "pt-PT",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Algarve Frio Técnico Lda.",
+    "vendor_tax_id": "PT 510 224 987",
+    "invoice_number": "AFT-1187",
+    "invoice_date": "2026-03-11",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Compressor 1,5 CV",
+        "quantity": "2",
+        "unit_price": "389.00",
+        "line_total": "778.00"
+      },
+      {
+        "description": "Filtro de ar secagem",
+        "quantity": "6",
+        "unit_price": "22.40",
+        "line_total": "134.40"
+      }
+    ],
+    "tax": "209.85",
+    "freight": "45.00",
+    "handling": "10.00",
+    "incoterms": "DAP",
+    "total": "1177.25"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "file": "fr-fr-01.pdf",
+  "synthetic": true,
+  "language": "fr",
+  "locale": "fr-FR",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Atelier Rhône Mécanique SARL",
+    "vendor_tax_id": "FR 32 482 915 376",
+    "invoice_number": "FAC-2026-0457",
+    "invoice_date": "2026-01-27",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Roulement à billes 6205",
+        "quantity": "16",
+        "unit_price": "11.40",
+        "line_total": "182.40"
+      },
+      {
+        "description": "Huile hydraulique 5 L",
+        "quantity": "4",
+        "unit_price": "34.75",
+        "line_total": "139.00"
+      }
+    ],
+    "tax": "64.28",
+    "freight": "29.00",
+    "handling": "0.00",
+    "incoterms": "DAP",
+    "total": "414.68"
+  }
+}

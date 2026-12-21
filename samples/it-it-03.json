@@ -1,0 +1,33 @@
+{
+  "file": "it-it-03.pdf",
+  "synthetic": true,
+  "language": "it",
+  "locale": "it-IT",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Lombardia Ferramenta S.r.l.",
+    "vendor_tax_id": "IT 09518830155",
+    "invoice_number": "LF-3307",
+    "invoice_date": "2026-03-25",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Viti inox M6 (confezione)",
+        "quantity": "12",
+        "unit_price": "9.10",
+        "line_total": "109.20"
+      },
+      {
+        "description": "Disco da taglio 115 mm",
+        "quantity": "40",
+        "unit_price": "1.60",
+        "line_total": "64.00"
+      }
+    ],
+    "tax": "38.10",
+    "freight": "16.50",
+    "handling": "0.00",
+    "incoterms": null,
+    "total": "227.80"
+  }
+}

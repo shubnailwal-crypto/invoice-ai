@@ -1,0 +1,33 @@
+{
+  "file": "en-gb-01.pdf",
+  "synthetic": true,
+  "language": "en",
+  "locale": "en-GB",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Thames Valley Fasteners Ltd",
+    "vendor_tax_id": "GB 224 7716 83",
+    "invoice_number": "TVF-55102",
+    "invoice_date": "2026-01-19",
+    "currency": "GBP",
+    "line_items": [
+      {
+        "description": "Stainless washers M8 (pack 500)",
+        "quantity": "6",
+        "unit_price": "14.25",
+        "line_total": "85.50"
+      },
+      {
+        "description": "Anchor bolts 12x100",
+        "quantity": "40",
+        "unit_price": "1.85",
+        "line_total": "74.00"
+      }
+    ],
+    "tax": "31.90",
+    "freight": "32.00",
+    "handling": "0.00",
+    "incoterms": "DAP",
+    "total": "223.40"
+  }
+}

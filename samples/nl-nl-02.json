@@ -1,0 +1,33 @@
+{
+  "file": "nl-nl-02.pdf",
+  "synthetic": true,
+  "language": "nl",
+  "locale": "nl-NL",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Utrechtse Groenvoorziening B.V.",
+    "vendor_tax_id": "NL 003217890B01",
+    "invoice_number": "UG-5528",
+    "invoice_date": "2026-03-03",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Grond potting 40 L",
+        "quantity": "50",
+        "unit_price": "3.95",
+        "line_total": "197.50"
+      },
+      {
+        "description": "Plantenbak kunststof 60 cm",
+        "quantity": "8",
+        "unit_price": "24.50",
+        "line_total": "196.00"
+      }
+    ],
+    "tax": "82.64",
+    "freight": "85.00",
+    "handling": "15.00",
+    "incoterms": null,
+    "total": "576.14"
+  }
+}

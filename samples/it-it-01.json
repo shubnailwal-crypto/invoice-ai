@@ -1,0 +1,33 @@
+{
+  "file": "it-it-01.pdf",
+  "synthetic": true,
+  "language": "it",
+  "locale": "it-IT",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Padana Meccanica S.r.l.",
+    "vendor_tax_id": "IT 02841750378",
+    "invoice_number": "PM-2026/0412",
+    "invoice_date": "2026-01-30",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Cuscinetto SKF 6308",
+        "quantity": "10",
+        "unit_price": "26.40",
+        "line_total": "264.00"
+      },
+      {
+        "description": "Olio lubrificante 1 L",
+        "quantity": "24",
+        "unit_price": "7.85",
+        "line_total": "188.40"
+      }
+    ],
+    "tax": "99.53",
+    "freight": "30.00",
+    "handling": "0.00",
+    "incoterms": "DAP",
+    "total": "581.93"
+  }
+}

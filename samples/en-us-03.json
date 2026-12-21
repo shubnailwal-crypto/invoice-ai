@@ -1,0 +1,33 @@
+{
+  "file": "en-us-03.pdf",
+  "synthetic": true,
+  "language": "en",
+  "locale": "en-US",
+  "scan_quality": "poor",
+  "invoice": {
+    "vendor_name": "Brightline Medical Supply Inc.",
+    "vendor_tax_id": "EIN 62-0018837",
+    "invoice_number": "BM-30591",
+    "invoice_date": "2026-04-02",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Nitrile gloves L (box)",
+        "quantity": "25",
+        "unit_price": "11.20",
+        "line_total": "280.00"
+      },
+      {
+        "description": "Surgical masks (case)",
+        "quantity": "6",
+        "unit_price": "58.00",
+        "line_total": "348.00"
+      }
+    ],
+    "tax": "39.25",
+    "freight": "85.00",
+    "handling": "9.90",
+    "incoterms": "FOB",
+    "total": "762.15"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "file": "nl-nl-03.pdf",
+  "synthetic": true,
+  "language": "nl",
+  "locale": "nl-NL",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Brabant Verpakkingen B.V.",
+    "vendor_tax_id": "NL 821044563B01",
+    "invoice_number": "BV-1190",
+    "invoice_date": "2026-04-14",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Vouwdoos A4 (100 stuks)",
+        "quantity": "15",
+        "unit_price": "41.00",
+        "line_total": "615.00"
+      },
+      {
+        "description": "Vulmateriaal papier 10 kg",
+        "quantity": "6",
+        "unit_price": "18.75",
+        "line_total": "112.50"
+      }
+    ],
+    "tax": "152.78",
+    "freight": "0.00",
+    "handling": "9.00",
+    "incoterms": null,
+    "total": "889.28"
+  }
+}

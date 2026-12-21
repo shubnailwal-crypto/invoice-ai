@@ -1,0 +1,33 @@
+{
+  "file": "en-us-02.pdf",
+  "synthetic": true,
+  "language": "en",
+  "locale": "en-US",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Cascade Paper & Print LLC",
+    "vendor_tax_id": "EIN 84-5510293",
+    "invoice_number": "CP-7782",
+    "invoice_date": "2026-03-14",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Copy paper A4 (case)",
+        "quantity": "10",
+        "unit_price": "42.00",
+        "line_total": "420.00"
+      },
+      {
+        "description": "Toner cartridge black",
+        "quantity": "3",
+        "unit_price": "119.99",
+        "line_total": "359.97"
+      }
+    ],
+    "tax": "64.35",
+    "freight": "0.00",
+    "handling": "0.00",
+    "incoterms": null,
+    "total": "844.32"
+  }
+}

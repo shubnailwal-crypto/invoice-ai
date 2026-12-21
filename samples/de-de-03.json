@@ -1,0 +1,33 @@
+{
+  "file": "de-de-03.pdf",
+  "synthetic": true,
+  "language": "de",
+  "locale": "de-DE",
+  "scan_quality": "poor",
+  "invoice": {
+    "vendor_name": "Rhein Verpackung GmbH",
+    "vendor_tax_id": "DE 259 003 816",
+    "invoice_number": "RV-7-2231",
+    "invoice_date": "2026-04-09",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Wellpappe-Kartons 60x40 cm",
+        "quantity": "120",
+        "unit_price": "1.25",
+        "line_total": "150.00"
+      },
+      {
+        "description": "Klebeband 50 m transparent",
+        "quantity": "30",
+        "unit_price": "2.10",
+        "line_total": "63.00"
+      }
+    ],
+    "tax": "40.47",
+    "freight": "48.00",
+    "handling": "5.00",
+    "incoterms": null,
+    "total": "306.47"
+  }
+}

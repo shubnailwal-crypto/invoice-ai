@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 1287 >>
+stream
+BT /F1 8 Tf 50 812 Td (Fournisseur) Tj ET
+BT /F2 13 Tf 50 798 Td (Vosges Bois Artisan SARL) Tj ET
+BT /F1 9 Tf 50 783 Td (27 route de Colmar, 88000 Épinal) Tj ET
+BT /F1 9 Tf 50 769 Td (FR 74 330 118 572) Tj ET
+BT /F2 20 Tf 370 798 Td (Facture) Tj ET
+BT /F1 9.5 Tf 370 774 Td (N° de facture: VBA-0311) Tj ET
+BT /F1 9.5 Tf 370 760 Td (Date: 17/03/2026) Tj ET
+BT /F2 9 Tf 50 700 Td (Désignation) Tj ET
+BT /F2 9 Tf 330 700 Td (Qté) Tj ET
+BT /F2 9 Tf 385 700 Td (Prix unitaire) Tj ET
+BT /F2 9 Tf 490 700 Td (Montant) Tj ET
+BT /F1 9.5 Tf 50 682 Td (Planche chêne 27 mm) Tj ET
+BT /F1 9.5 Tf 330 682 Td (14) Tj ET
+BT /F1 9.5 Tf 385 682 Td (62,00 €) Tj ET
+BT /F1 9.5 Tf 490 682 Td (868,00 €) Tj ET
+BT /F1 9.5 Tf 50 664 Td (Vis bois 5x60 \(boîte\)) Tj ET
+BT /F1 9.5 Tf 330 664 Td (8) Tj ET
+BT /F1 9.5 Tf 385 664 Td (7,90 €) Tj ET
+BT /F1 9.5 Tf 490 664 Td (63,20 €) Tj ET
+BT /F1 9.5 Tf 385 634 Td (Sous-total HT) Tj ET
+BT /F1 9.5 Tf 490 634 Td (931,20 €) Tj ET
+BT /F1 9.5 Tf 385 618 Td (Transport) Tj ET
+BT /F1 9.5 Tf 490 618 Td (40,00 €) Tj ET
+BT /F1 9.5 Tf 385 602 Td (Manutention) Tj ET
+BT /F1 9.5 Tf 490 602 Td (0,00 €) Tj ET
+BT /F1 9.5 Tf 385 586 Td (TVA 5.5%) Tj ET
+BT /F1 9.5 Tf 490 586 Td (51,22 €) Tj ET
+BT /F2 9.5 Tf 385 570 Td (Total TTC) Tj ET
+BT /F2 9.5 Tf 490 570 Td (1 022,42 €) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1789
+%%EOF

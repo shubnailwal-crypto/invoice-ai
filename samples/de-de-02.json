@@ -1,0 +1,33 @@
+{
+  "file": "de-de-02.pdf",
+  "synthetic": true,
+  "language": "de",
+  "locale": "de-DE",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Elbe Werkzeug & Stahl GmbH",
+    "vendor_tax_id": "DE 118 904 277",
+    "invoice_number": "EWS-88412",
+    "invoice_date": "2026-02-08",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Bohrer HSS-G 8 mm",
+        "quantity": "25",
+        "unit_price": "3.40",
+        "line_total": "85.00"
+      },
+      {
+        "description": "Schleifscheibe 125 mm",
+        "quantity": "50",
+        "unit_price": "1.15",
+        "line_total": "57.50"
+      }
+    ],
+    "tax": "27.08",
+    "freight": "0.00",
+    "handling": "12.00",
+    "incoterms": null,
+    "total": "181.58"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "file": "en-au-03.pdf",
+  "synthetic": true,
+  "language": "en",
+  "locale": "en-AU",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Swan Hills Electrical Pty Ltd",
+    "vendor_tax_id": "ABN 70 551 009 874",
+    "invoice_number": "SHE-1206",
+    "invoice_date": "2026-04-21",
+    "currency": "AUD",
+    "line_items": [
+      {
+        "description": "Cable 2.5 mm² (100 m)",
+        "quantity": "2",
+        "unit_price": "142.00",
+        "line_total": "284.00"
+      },
+      {
+        "description": "RCD 30 mA 2-pole",
+        "quantity": "4",
+        "unit_price": "58.30",
+        "line_total": "233.20"
+      }
+    ],
+    "tax": "51.72",
+    "freight": "25.00",
+    "handling": "15.00",
+    "incoterms": null,
+    "total": "608.92"
+  }
+}

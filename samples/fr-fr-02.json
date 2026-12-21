@@ -1,0 +1,33 @@
+{
+  "file": "fr-fr-02.pdf",
+  "synthetic": true,
+  "language": "fr",
+  "locale": "fr-FR",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Océan Textiles SAS",
+    "vendor_tax_id": "FR 58 917 204 663",
+    "invoice_number": "OT-22019",
+    "invoice_date": "2026-02-24",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Tissu coton 140 cm (mètre)",
+        "quantity": "1200",
+        "unit_price": "4.85",
+        "line_total": "5820.00"
+      },
+      {
+        "description": "Fil à coudre polyester",
+        "quantity": "60",
+        "unit_price": "2.30",
+        "line_total": "138.00"
+      }
+    ],
+    "tax": "1191.60",
+    "freight": "150.00",
+    "handling": "25.00",
+    "incoterms": "FCA",
+    "total": "7324.60"
+  }
+}

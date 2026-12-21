@@ -1,0 +1,33 @@
+{
+  "file": "es-es-03.pdf",
+  "synthetic": true,
+  "language": "es",
+  "locale": "es-ES",
+  "scan_quality": "poor",
+  "invoice": {
+    "vendor_name": "Tramontana Náutica S.L.",
+    "vendor_tax_id": "ES B07 332 694",
+    "invoice_number": "TN-0455",
+    "invoice_date": "2026-04-02",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Cabo de amarre 12 mm (50 m)",
+        "quantity": "4",
+        "unit_price": "68.00",
+        "line_total": "272.00"
+      },
+      {
+        "description": "Defensa náutica 60 cm",
+        "quantity": "6",
+        "unit_price": "23.50",
+        "line_total": "141.00"
+      }
+    ],
+    "tax": "86.73",
+    "freight": "0.00",
+    "handling": "18.00",
+    "incoterms": null,
+    "total": "517.73"
+  }
+}

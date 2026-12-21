@@ -1,0 +1,33 @@
+{
+  "file": "en-gb-03.pdf",
+  "synthetic": true,
+  "language": "en",
+  "locale": "en-GB",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Clyde Coastal Packaging Ltd",
+    "vendor_tax_id": "GB 306 1182 47",
+    "invoice_number": "CCP-9018",
+    "invoice_date": "2026-03-30",
+    "currency": "GBP",
+    "line_items": [
+      {
+        "description": "Corrugated boxes 40x30x20",
+        "quantity": "200",
+        "unit_price": "0.95",
+        "line_total": "190.00"
+      },
+      {
+        "description": "Pallet wrap roll 500 mm",
+        "quantity": "8",
+        "unit_price": "4.40",
+        "line_total": "35.20"
+      }
+    ],
+    "tax": "45.04",
+    "freight": "58.00",
+    "handling": "0.00",
+    "incoterms": "EXW",
+    "total": "328.24"
+  }
+}

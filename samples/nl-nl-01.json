@@ -1,0 +1,33 @@
+{
+  "file": "nl-nl-01.pdf",
+  "synthetic": true,
+  "language": "nl",
+  "locale": "nl-NL",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Zaandam Techniek B.V.",
+    "vendor_tax_id": "NL 8512.44.771.B01",
+    "invoice_number": "ZT-240617",
+    "invoice_date": "2026-02-26",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Kabelgoot 60x100 mm (2 m)",
+        "quantity": "18",
+        "unit_price": "13.75",
+        "line_total": "247.50"
+      },
+      {
+        "description": "Montageset kabelbinders",
+        "quantity": "5",
+        "unit_price": "8.20",
+        "line_total": "41.00"
+      }
+    ],
+    "tax": "60.59",
+    "freight": "19.95",
+    "handling": "0.00",
+    "incoterms": null,
+    "total": "369.04"
+  }
+}

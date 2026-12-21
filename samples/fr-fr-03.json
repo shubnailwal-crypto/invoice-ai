@@ -1,0 +1,33 @@
+{
+  "file": "fr-fr-03.pdf",
+  "synthetic": true,
+  "language": "fr",
+  "locale": "fr-FR",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Vosges Bois Artisan SARL",
+    "vendor_tax_id": "FR 74 330 118 572",
+    "invoice_number": "VBA-0311",
+    "invoice_date": "2026-03-17",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Planche chêne 27 mm",
+        "quantity": "14",
+        "unit_price": "62.00",
+        "line_total": "868.00"
+      },
+      {
+        "description": "Vis bois 5x60 (boîte)",
+        "quantity": "8",
+        "unit_price": "7.90",
+        "line_total": "63.20"
+      }
+    ],
+    "tax": "51.22",
+    "freight": "40.00",
+    "handling": "0.00",
+    "incoterms": null,
+    "total": "1022.42"
+  }
+}

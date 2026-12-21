@@ -1,0 +1,33 @@
+{
+  "file": "pt-pt-03.pdf",
+  "synthetic": true,
+  "language": "pt",
+  "locale": "pt-PT",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Minho Azeites Lda.",
+    "vendor_tax_id": "PT 502 886 371",
+    "invoice_number": "MAZ-0042",
+    "invoice_date": "2026-04-06",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Azeite virgem extra 5 L",
+        "quantity": "24",
+        "unit_price": "19.80",
+        "line_total": "475.20"
+      },
+      {
+        "description": "Caixa de cartão 6 unid.",
+        "quantity": "20",
+        "unit_price": "1.10",
+        "line_total": "22.00"
+      }
+    ],
+    "tax": "114.36",
+    "freight": "0.00",
+    "handling": "0.00",
+    "incoterms": null,
+    "total": "611.56"
+  }
+}

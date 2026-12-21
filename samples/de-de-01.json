@@ -1,0 +1,33 @@
+{
+  "file": "de-de-01.pdf",
+  "synthetic": true,
+  "language": "de",
+  "locale": "de-DE",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Müller Bürotechnik GmbH",
+    "vendor_tax_id": "DE 287 561 034",
+    "invoice_number": "RE-2026-0318",
+    "invoice_date": "2026-03-02",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Bürostuhl ergonomisch",
+        "quantity": "3",
+        "unit_price": "289.00",
+        "line_total": "867.00"
+      },
+      {
+        "description": "Druckerpapier A4 (5 Pakete)",
+        "quantity": "12",
+        "unit_price": "9.80",
+        "line_total": "117.60"
+      }
+    ],
+    "tax": "187.07",
+    "freight": "35.90",
+    "handling": "0.00",
+    "incoterms": "DAP",
+    "total": "1207.57"
+  }
+}

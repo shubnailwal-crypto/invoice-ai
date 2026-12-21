@@ -1,0 +1,33 @@
+{
+  "file": "it-it-02.pdf",
+  "synthetic": true,
+  "language": "it",
+  "locale": "it-IT",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Adriatica Imballaggi S.p.A.",
+    "vendor_tax_id": "IT 00617230422",
+    "invoice_number": "AI-88731",
+    "invoice_date": "2026-02-19",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Film estensibile 500 mm",
+        "quantity": "30",
+        "unit_price": "6.20",
+        "line_total": "186.00"
+      },
+      {
+        "description": "Scatole cartone 50x40x30",
+        "quantity": "500",
+        "unit_price": "0.84",
+        "line_total": "420.00"
+      }
+    ],
+    "tax": "133.32",
+    "freight": "0.00",
+    "handling": "20.00",
+    "incoterms": null,
+    "total": "759.32"
+  }
+}

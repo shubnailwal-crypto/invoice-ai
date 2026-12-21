@@ -1,0 +1,33 @@
+{
+  "file": "en-au-02.pdf",
+  "synthetic": true,
+  "language": "en",
+  "locale": "en-AU",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Murray Valley Irrigation Pty Ltd",
+    "vendor_tax_id": "ABN 33 109 442 018",
+    "invoice_number": "MVI-0098",
+    "invoice_date": "2026-03-06",
+    "currency": "AUD",
+    "line_items": [
+      {
+        "description": "Drip line 16 mm (100 m)",
+        "quantity": "3",
+        "unit_price": "86.00",
+        "line_total": "258.00"
+      },
+      {
+        "description": "Pressure regulator 1/2 in",
+        "quantity": "10",
+        "unit_price": "12.45",
+        "line_total": "124.50"
+      }
+    ],
+    "tax": "38.25",
+    "freight": "0.00",
+    "handling": "0.00",
+    "incoterms": null,
+    "total": "420.75"
+  }
+}

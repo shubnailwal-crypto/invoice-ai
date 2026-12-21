@@ -1,0 +1,33 @@
+{
+  "file": "en-us-01.pdf",
+  "synthetic": true,
+  "language": "en",
+  "locale": "en-US",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Ferrum Industrial Supply Co.",
+    "vendor_tax_id": "EIN 91-2834517",
+    "invoice_number": "US-20417",
+    "invoice_date": "2026-02-03",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Steel hex bolts M10 (box of 100)",
+        "quantity": "4",
+        "unit_price": "38.50",
+        "line_total": "154.00"
+      },
+      {
+        "description": "Cutting disc 230 mm",
+        "quantity": "12",
+        "unit_price": "6.75",
+        "line_total": "81.00"
+      }
+    ],
+    "tax": "19.39",
+    "freight": "45.00",
+    "handling": "12.50",
+    "incoterms": null,
+    "total": "311.89"
+  }
+}

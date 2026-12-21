@@ -1,0 +1,33 @@
+{
+  "file": "es-es-02.pdf",
+  "synthetic": true,
+  "language": "es",
+  "locale": "es-ES",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Castilla Graneles y Piensos S.A.",
+    "vendor_tax_id": "ES A47 005 136",
+    "invoice_number": "CGP-77310",
+    "invoice_date": "2026-03-09",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Pienso cerdo engorde (saco 25 kg)",
+        "quantity": "60",
+        "unit_price": "21.60",
+        "line_total": "1296.00"
+      },
+      {
+        "description": "Sal mineral bloque 5 kg",
+        "quantity": "100",
+        "unit_price": "1.35",
+        "line_total": "135.00"
+      }
+    ],
+    "tax": "143.10",
+    "freight": "90.00",
+    "handling": "0.00",
+    "incoterms": null,
+    "total": "1664.10"
+  }
+}

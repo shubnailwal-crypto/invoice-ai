@@ -1,0 +1,33 @@
+{
+  "file": "en-gb-02.pdf",
+  "synthetic": true,
+  "language": "en",
+  "locale": "en-GB",
+  "scan_quality": "clean",
+  "invoice": {
+    "vendor_name": "Northgate Print Works Ltd",
+    "vendor_tax_id": "GB 118 4420 09",
+    "invoice_number": "NPW-2231",
+    "invoice_date": "2026-02-27",
+    "currency": "GBP",
+    "line_items": [
+      {
+        "description": "Business cards (500)",
+        "quantity": "2",
+        "unit_price": "38.00",
+        "line_total": "76.00"
+      },
+      {
+        "description": "Banner 2x1 m vinyl",
+        "quantity": "1",
+        "unit_price": "64.50",
+        "line_total": "64.50"
+      }
+    ],
+    "tax": "28.10",
+    "freight": "0.00",
+    "handling": "7.50",
+    "incoterms": null,
+    "total": "176.10"
+  }
+}
