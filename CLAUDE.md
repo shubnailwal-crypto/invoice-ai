@@ -46,7 +46,7 @@ docs/       PROMPTS.md and notes
 ## Status
 - [x] Steps 1-3: tools, repo, Docker Compose
 - [x] Step 4: test set (samples/ with expected JSON)
-- [ ] Step 5: Pydantic schema and passes_math()
+- [x] Step 5: Pydantic schema and passes_math()
 - [ ] Step 6: Textract on one invoice
 - [ ] Step 7: map Textract output to schema
 - [ ] Step 8: LLM fills gaps (Ollama)
